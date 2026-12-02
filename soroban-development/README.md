@@ -356,6 +356,10 @@ pub fn deposit(e: &Env, user: Address, amount: i128) {
 
 Reads, writes, and automatic restoration do not extend a TTL. A TTL is extended only when the contract calls `extend_ttl()` or someone submits an `ExtendFootprintTTLOp`. Automatically restored entries start at the minimum TTL, so extend them if they need to stay live longer. See [State archival](https://developers.stellar.org/docs/learn/fundamentals/contract-development/storage/state-archival).
 
+### 5. SDK Newer Than the Network
+
+The network rejects the upload of a contract built for a newer protocol with the error `contract protocol number is newer than host`. Testnet upgrades to a new protocol before Mainnet. A contract built with a newer SDK can upload on Testnet and fail on Mainnet. Use the `soroban-sdk` version that [Software Versions](https://developers.stellar.org/docs/networks/software-versions) lists for the protocol your target network runs.
+
 ## Resources
 
 - [Stellar Developer Docs - Smart Contracts](https://developers.stellar.org/docs/build/smart-contracts)

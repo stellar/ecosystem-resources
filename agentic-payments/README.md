@@ -13,7 +13,7 @@ Both protocols turn the HTTP `402 Payment Required` status into a machine-readab
 
 | | x402 | MPP |
 |---|------|-----|
-| **Spec owner** | Coinbase Developer Platform ([x402.org](https://www.x402.org)) | [mpp.dev](https://mpp.dev) |
+| **Spec owner** | x402 Foundation at the Linux Foundation, created at Coinbase ([x402.org](https://www.x402.org)) | [mpp.dev](https://mpp.dev) |
 | **Settlement** | A **facilitator** verifies and settles | The **server** verifies and settles itself, no facilitator |
 | **What the client signs** | A Soroban authorization entry for a SEP-41 `transfer` | Charge: a SAC `transfer` (auth entry or own tx). Session: off-chain commitments |
 | **High-frequency mode** | No | Yes: payment channels (session intent) |
@@ -25,7 +25,7 @@ Both protocols turn the HTTP `402 Payment Required` status into a machine-readab
 ### Quick Decision Guide
 
 **Choose x402 if:**
-- You want the widest ecosystem compatibility (Coinbase x402 clients and servers)
+- You want the widest ecosystem compatibility (x402 clients and servers)
 - You do not want to run settlement yourself
 - Each request is paid on its own
 
@@ -283,6 +283,7 @@ Import from `@stellar/mpp/channel/server` and `@stellar/mpp/channel/client`. The
 | [x402 starter template](https://github.com/ElliotFriend/x402/tree/stellar-browser-wallet-example/examples/typescript/fullstack/browser-wallet-example) | Full-stack x402 with browser wallet signing |
 | [MPP demo](https://mpp.stellar.buzz) ([source](https://github.com/stellar/stellar-mpp-sdk/tree/main/demo)) | 0.01 USDC per request on testnet |
 | [stellar/stellar-mpp-sdk](https://github.com/stellar/stellar-mpp-sdk) | `@stellar/mpp` source, charge server and client examples |
+| [MPP Router](https://github.com/mpprouter/rozo-mpprouter) | Open-source app running MPP on Mainnet, accepts USDC payments for API requests |
 | [1-shot Stellar x402 app](https://github.com/oceans404/1-shot-stellar/tree/main/x402-app) | Video paywall built with x402 |
 
 ## Common Pitfalls
@@ -317,7 +318,7 @@ Import from `@stellar/mpp/channel/server` and `@stellar/mpp/channel/client`. The
 - [Pay for APIs with x402 (Stellar CLI)](https://developers.stellar.org/docs/tools/cli/agent-cli/guides/pay-for-apis-x402)
 
 **Specs and packages:**
-- [x402 specification](https://www.x402.org) · [coinbase/x402](https://github.com/coinbase/x402) · [@x402/stellar](https://www.npmjs.com/package/@x402/stellar)
+- [x402 specification](https://www.x402.org) · [x402-foundation/x402](https://github.com/x402-foundation/x402) · [@x402/stellar](https://www.npmjs.com/package/@x402/stellar)
 - [MPP specification](https://mpp.dev) · [@stellar/mpp](https://www.npmjs.com/package/@stellar/mpp) · [mppx](https://www.npmjs.com/package/mppx)
 - [OpenZeppelin x402 facilitator docs](https://docs.openzeppelin.com/relayer/1.4.x/guides/stellar-x402-facilitator-guide)
 
