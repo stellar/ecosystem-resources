@@ -121,6 +121,12 @@ Protocol 26 ("Yardstick") continued this work. See the [Yardstick upgrade guide]
 
 Host functions: `g1_add`, `g1_mul`, and `pairing_check` (the last step when you verify a pairing-based proof). You still generate proofs off-chain (Noir, RISC Zero, Circom) and deploy a verifier contract.
 
+[CAP-80](https://github.com/stellar/stellar-protocol/blob/master/core/cap-0080.md) (Efficient BN254 ZK Operations) adds more:
+
+- BN254 G1 multi-scalar multiplication
+- Scalar-field modular addition, subtraction, multiplication, exponentiation, and inversion
+- Curve-membership checks for BN254 G1 and BLS12-381 G1/G2 points
+
 - [Soroban SDK BN254 docs](https://docs.rs/soroban-sdk/latest/soroban_sdk/_migrating/v25_bn254/index.html)
 
 ### Poseidon

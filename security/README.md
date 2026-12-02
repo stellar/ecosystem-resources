@@ -87,13 +87,13 @@ kup install komet
 | **GitHub** | [runtimeverification/komet](https://github.com/runtimeverification/komet) |
 | **Type** | Fuzzing and formal verification |
 
-### Soroban Security Portal
+### Stellar Security Portal
 
 A community database of Soroban audit reports and vulnerability findings, with semantic search. Built by Inferara. Use it to learn what auditors found in projects like yours.
 
 | Feature | Details |
 |---------|---------|
-| **Website** | [sorobansecurity.com](https://sorobansecurity.com) |
+| **Website** | [stellarsecurityportal.com](https://stellarsecurityportal.com/) |
 | **Type** | Audit and vulnerability database |
 
 ## Audit Programs
@@ -223,4 +223,4 @@ pub fn withdraw(e: &Env, user: Address, amount: i128) {
 - [Soroban Audit Bank](https://stellar.org/grants-and-funding/soroban-audit-bank)
 - [Almanax](https://www.almanax.ai)
 - [Certora Sunbeam](https://docs.certora.com/en/latest/docs/sunbeam/index.html)
-- [Soroban Security Portal](https://sorobansecurity.com)
+- [Stellar Security Portal](https://stellarsecurityportal.com/)
