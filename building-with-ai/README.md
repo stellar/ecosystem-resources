@@ -132,7 +132,7 @@ Repurposes the HTTP 402 Payment Required status into a real payment mechanism po
 - **Coinbase x402 facilitator** — testnet only; no API key, fees sponsored
 - **Your own** — run a facilitator, or facilitate in your own process; that account pays the fees
 
-Call `GET <facilitator-url>/supported` to check that an operator serves your network before you go live.
+Call `GET <facilitator-url>/supported` to check that an operator serves your network before you go live. On Build on Stellar Relayer, send your API key with the call. Without it, the endpoint answers `401 Unauthorized`.
 
 - **Full guide (x402 + MPP with code):** [agentic-payments/](../agentic-payments/README.md)
 - **Docs:** [developers.stellar.org/docs/build/agentic-payments/x402](https://developers.stellar.org/docs/build/agentic-payments/x402)

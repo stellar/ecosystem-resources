@@ -67,7 +67,14 @@ The receiving account (`payTo` / `recipient`) also needs a USDC trustline.
 | **Rail402** (community) | Testnet + Mainnet | See [docs.rail402.dev](https://docs.rail402.dev) | Mainnet only | Not audited ([security report](https://docs.rail402.dev/security/report)). Sponsored fees. `exact` scheme. Bazaar discovery catalog at `/discovery/search`. |
 | **Vellar** (community) | Testnet only | See [docs.vellar.xyz](https://docs.vellar.xyz) | | Not audited. Adds a discovery catalog agents can query. |
 
-A facilitator sees the payment before the network does. Picking one is a trust decision. Call `GET <facilitator-url>/supported` to check that it serves your network.
+A facilitator sees the payment before the network does. Picking one is a trust decision. Call `GET <facilitator-url>/supported` to check that it serves your network. Built on Stellar answers `401 Unauthorized` without an API key:
+
+```bash
+curl -H "Authorization: Bearer YOUR_API_KEY" https://channels.openzeppelin.com/x402/testnet/supported
+# HTTP 200 with JSON listing the supported kinds (network, scheme "exact", x402Version 2)
+```
+
+For mainnet, use `https://channels.openzeppelin.com/x402/supported` with a mainnet key.
 
 ### Server (Express)
 
