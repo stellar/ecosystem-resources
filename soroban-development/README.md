@@ -271,6 +271,8 @@ fn test_with_auth() {
 stellar contract build
 ```
 
+Use a `stellar-cli` whose major version is the same as or newer than the `soroban-sdk` major version. With `soroban-sdk` 30, running `cargo build --target wasm32v1-none --release` directly, or building with an older `stellar-cli`, fails with the error `soroban-sdk requires stellar-cli v30.0.0+ to build a contract`.
+
 ### Deploy to Testnet
 
 ```bash
