@@ -59,6 +59,7 @@ In addition to workshop materials, this repository includes reference guides on 
 | [Cross-Chain](./cross-chain/) | USDT0 + LayerZero OFT, Circle CCTP, Axelar, SODAX |
 | [Agentic Payments](./agentic-payments/) | x402, MPP, Stellar CLI for Agents |
 | [Privacy & ZK](./privacy-zk/) | Private payments, confidential tokens, ZK verifiers |
+| [Quantum Readiness](./quantum-readiness/) | Post-quantum ML-DSA signers for contract accounts |
 | [Community Tools](./community-tools/) | SCF-funded dev tools: Rust helpers, resource reports, Solidity, Unity |
 | [Learning Resources](./learning/) | Tutorials, examples, interactive platforms |
 | [Building with AI](./building-with-ai/) | AI-powered development tools |
@@ -104,6 +105,7 @@ In addition to workshop materials, this repository includes reference guides on 
 - [Cross-Chain](./cross-chain/) - USDT0 over LayerZero, build your own OFT/OApp, Circle CCTP (to and from Stellar), Axelar GMP/ITS, SODAX intents
 - [Agentic Payments](./agentic-payments/) - x402 (facilitators incl. Rail402), MPP charge and session, [Stellar CLI for Agents](./agentic-payments/stellar-cli-for-agents.md)
 - [Privacy & ZK](./privacy-zk/) - Stellar Private Payments, Confidential Tokens, RISC Zero and UltraHonk verifiers, BN254 and Poseidon, Moonlight
+- [Quantum Readiness](./quantum-readiness/) - ML-DSA host functions, signing libraries, adding ML-DSA to OpenZeppelin and custom accounts, ecosystem projects
 - [Data Indexing](./indexers/) - Mercury, Goldsky, OBSRVR, Space and Time
 - [Community Tools](./community-tools/) - soroban-sdk-tools, Stellar Resource Usage, Transaction Visualizer, Solang, Unity kit, Tansu
 - [Learning Resources](./learning/) - Examples, interactive platforms, tutorials
