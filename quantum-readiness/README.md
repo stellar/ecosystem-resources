@@ -4,7 +4,9 @@ This guide covers post-quantum ML-DSA signatures on Stellar: what works today, w
 
 ## Overview
 
-A large enough quantum computer could forge the Ed25519 signatures that Stellar accounts use today. SDF's [Quantum Preparedness Plan](https://stellar.org/blog/foundation-news/introducing-the-quantum-preparedness-plan) moves the network to post-quantum signatures in stages. The first stage is live: since Protocol 30 ([CAP-87](https://github.com/stellar/stellar-protocol/blob/master/core/cap-0087.md)), contracts can verify ML-DSA signatures. ML-DSA is the post-quantum scheme that NIST standardized in [FIPS 204](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.204.pdf).
+Ed25519, the signature scheme Stellar accounts use today, isn't broken. No quantum computer that exists today can forge it. In theory, a large enough one could, and moving a network to new signatures takes years. SDF's [Quantum Preparedness Plan](https://stellar.org/blog/foundation-news/introducing-the-quantum-preparedness-plan) moves the network to post-quantum signatures in stages. The first stage is live: since Protocol 30 ([CAP-87](https://github.com/stellar/stellar-protocol/blob/master/core/cap-0087.md)), contracts can verify ML-DSA signatures. ML-DSA is the post-quantum scheme that NIST standardized in [FIPS 204](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.204.pdf).
+
+> **Latest status:** [Quantum Readiness on Stellar](https://stellar.org/quantum-readiness) is SDF's hub for where each stage stands, updates, an FAQ, and network status. If anything here disagrees with it, trust that page.
 
 | Stage | What it covers | Status |
 |-------|----------------|--------|
@@ -12,7 +14,7 @@ A large enough quantum computer could forge the Ed25519 signatures that Stellar 
 | Stage 2 | Post-quantum signers on `G...` addresses, without changing the public key or moving balances | Planned for Q1 2027 |
 | Stage 3 | Deprecating Ed25519 signatures for new transaction authorization | Preparation planned by Q2 2027. Activation depends on quantum computing progress and ecosystem readiness. |
 
-Network consensus moves separately, through a future upgrade to the Stellar Consensus Protocol. Stages 2 and 3 are plans, and their timing can change. The [Quantum Preparedness Update](https://stellar.org/blog/foundation-news/stellars-quantum-preparedness-update) has the latest status.
+Network consensus moves separately, through a future upgrade to the Stellar Consensus Protocol. Stages 2 and 3 are plans, and their timing can change. The [Quantum Readiness on Stellar](https://stellar.org/quantum-readiness) page has the latest status.
 
 ### Who Can Use It Today
 
@@ -108,6 +110,7 @@ Projects use different parameter sets and context strings, so signatures for one
 |---------|-----------|----------------|----------------|
 | [ML-DSA Account example](https://developers.stellar.org/docs/build/smart-contracts/example-contracts/ml-dsa-account) | Minimal contract account with one ML-DSA-65 key, in [soroban-examples](https://github.com/stellar/soroban-examples). API reference only. | ML-DSA-65 | Empty |
 | [Post-quantum Stellar tour](https://github.com/kalepail/pq-wallet-tour) | Browser tour: creates two ML-DSA-65 accounts on testnet and sends XLM between them | ML-DSA-65 | `stellar-pq-account:v1` |
+| [Nido](https://nido.fyi) | Passkey smart account wallet ([source](https://github.com/nidohq/nido)) built on [Perch](https://github.com/stellar-registry/perch), a policy-driven smart account framework. Every rule requires both the passkey and an ML-DSA-65 signature. The ML-DSA key is derived from the passkey (WebAuthn PRF), so there is no seed phrase. Live on [testnet](https://test.nido.fyi), Mainnet planned. Not yet audited. | ML-DSA-65 | `nido-mldsa-v1` |
 | [ML-DSA smart account demo](https://github.com/brunomlr/mldsa-smart-account-demo) | ML-DSA-65 signer on an OpenZeppelin smart account, with a TypeScript library and testnet scripts | ML-DSA-65 | `nido-mldsa-v1` |
 | [Manatee Wallet](https://github.com/lightsail-network/manatee-wallet) | Passkey-only smart account wallet with ML-DSA by default. Beta, not yet audited. | ML-DSA-44, 65, 87 | `manatee-wallet/v1` (raw ML-DSA signers) |
 | [Crossmint smart account](https://github.com/crossmint/stellar-smart-account) | Adds ML-DSA signers in v3. Not released yet, audit in progress. | ML-DSA-65, ML-DSA-87 | Empty |
@@ -125,6 +128,7 @@ Projects use different parameter sets and context strings, so signatures for one
 - [ML-DSA Account example](https://developers.stellar.org/docs/build/smart-contracts/example-contracts/ml-dsa-account)
 
 **Background:**
+- [Quantum Readiness on Stellar](https://stellar.org/quantum-readiness): SDF's hub for status, updates, an FAQ, and network status
 - [Introducing the Quantum Preparedness Plan](https://stellar.org/blog/foundation-news/introducing-the-quantum-preparedness-plan)
 - [Stellar's Quantum Preparedness Update](https://stellar.org/blog/foundation-news/stellars-quantum-preparedness-update)
 - [CAP-87](https://github.com/stellar/stellar-protocol/blob/master/core/cap-0087.md)
