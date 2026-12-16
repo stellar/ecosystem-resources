@@ -49,6 +49,7 @@ Note that the kit is still pre-1.0 (v0.4.x) with occasional breaking changes bet
 | Option | Type | Notes |
 |--------|------|-------|
 | [Scopuly](https://extension.scopuly.com/) | Wallet + extension | Pairs a browser extension with a mobile/desktop signer. Supports x402. Works through Stellar Wallets Kit. |
+| [Cosmos Pay Wallet](https://cosmospay.lat/wallet/) | Wallet + extension | Non-custodial wallet for web, desktop, and Android, with a Chrome, Edge, and Firefox extension. Sites connect through the injected `window.cosmosWallet` provider (`getAddress`, `getNetwork`, `signTransaction`, `signMessage`, `requestPayment`). The extension opens SEP-7 `web+stellar:pay` links. [Source](https://github.com/CosmosPay/CosmosPay-Wallet) |
 | [Blux](https://blux.cc/) | Wallet infrastructure | Sign in with email, social accounts, or passkeys, or connect an existing Stellar wallet. React and vanilla JS SDKs with ready-made modals. [Docs](https://docs.blux.cc/) |
 | [Privy](https://docs.privy.io/wallets/overview/chains) | Embedded wallets | Create Stellar wallets inside your app. [Guide](https://docs.privy.io/wallets/wallets/create/create-a-wallet) |
 | [Dfns](https://www.dfns.co/) | Wallet-as-a-service | Balances, history, transfers, and signing via API. [Stellar docs](https://docs.dfns.co/d/api-docs/wallets/broadcast-transaction/stellar) |

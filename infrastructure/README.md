@@ -261,6 +261,7 @@ For high-volume applications, consider:
 
 - **Blockdaemon** - Enterprise RPC
 - **QuickNode** - Multi-chain infrastructure
+- **Tatum** - Public Testnet and Mainnet RPC and Horizon endpoints. They work without an API key at 5 requests per minute, for development and testing. Mainnet RPC: `https://stellar-mainnet-soroban.gateway.tatum.io`. See the [RPC](https://developers.stellar.org/docs/data/apis/rpc/providers) and [Horizon](https://developers.stellar.org/docs/data/apis/horizon/providers) provider lists.
 - **Self-hosted** - Run your own nodes
 
 ## Self-Hosting
