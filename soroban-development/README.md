@@ -14,7 +14,7 @@ Soroban is Stellar's smart contract platform. Contracts are written in Rust and 
 # Install Rust
 curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
 
-# Add WASM target (Rust 1.84+)
+# Add WASM target (Rust 1.91+ for soroban-sdk 30; the target itself needs 1.84+)
 rustup target add wasm32v1-none
 
 # Install Stellar CLI
@@ -354,7 +354,7 @@ pub fn deposit(e: &Env, user: Address, amount: i128) {
 }
 ```
 
-Reads, writes, and automatic restoration do not extend a TTL. A TTL is extended only when the contract calls `extend_ttl()` or someone submits an `ExtendFootprintTTLOp`. Automatically restored entries start at the minimum TTL, so extend them if they need to stay live longer. See [State archival](https://developers.stellar.org/docs/learn/fundamentals/contract-development/storage/state-archival).
+Reads, writes, and automatic restoration do not extend a TTL. A TTL is extended only when a contract calls `extend_ttl()`, `extend_ttl_with_limits()`, or one of the matching `env.deployer()` functions, or when someone submits an `ExtendFootprintTTLOp`. Restored entries, whether restored automatically or with a `RestoreFootprintOp`, start at the minimum TTL, so extend them if they need to stay live longer. See [State archival](https://developers.stellar.org/docs/learn/fundamentals/contract-development/storage/state-archival).
 
 ### 5. SDK Newer Than the Network
 
