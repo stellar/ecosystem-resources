@@ -107,7 +107,12 @@ Only use custom Soroban tokens when you need:
 - Complex transfer logic (fees, restrictions)
 - Non-standard minting rules
 - Integration with specific DeFi mechanics
+- Decimals other than 7 (a SAC's `decimals()` returns 7 for every Stellar Asset)
+- Balances above `i64::MAX` (a trustline holds a 64-bit balance)
+- A pause that stops every transfer at once (the SAC has no pause)
 - Features not available in Stellar Assets
+
+See [Which form fits your token](https://developers.stellar.org/docs/tokens#which-form) for the full comparison.
 
 ### SEP-41 Token Interface
 
@@ -221,6 +226,9 @@ impl LPToken {
 
 - [Stellar Assets Documentation](https://developers.stellar.org/docs/learn/fundamentals/stellar-data-structures/assets)
 - [SEP-41: Token Interface](https://developers.stellar.org/docs/tokens/token-interface)
+- [Non-Fungible Tokens](https://developers.stellar.org/docs/tokens/non-fungible-tokens) - The SEP-50 draft interface: functions, events, token ID types, and sending a token to a contract
+- [Use a token from a contract](https://developers.stellar.org/docs/build/guides/tokens/stellar-asset-contract) - Call a token, receive and pull tokens, handle a failed transfer, and test with trustlines
+- [Pay out from a contract](https://developers.stellar.org/docs/build/guides/tokens/pay-out-from-a-contract) - Recipients a transfer can't reach, and designs that keep one recipient from blocking the others
 - [Asset Issuance Stack](https://developers.stellar.org/docs/tokens/asset-issuance-stack) - Issuer checklist of architecture, compliance, custody, and integration decisions to make before you launch an asset
 - [OpenZeppelin Stellar Contracts](https://github.com/OpenZeppelin/stellar-contracts)
 - [Native vs Soroban Tokens (CheesecakeLabs)](https://cheesecakelabs.com/blog/native-tokens-vs-soroban-tokens/)

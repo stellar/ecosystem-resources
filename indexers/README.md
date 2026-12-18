@@ -82,7 +82,7 @@ What data do you need?
   │   └─► Custom ETL (Goldsky, Mercury, SubQuery)
   │
   ├─ Enterprise analytics, compliance, BI
-  │   └─► Analytics Platform (Space and Time, Hubble)
+  │   └─► Analytics Platform (Space and Time, Allium, Hubble)
   │
   └─ Full control, learning, edge cases
       └─► Build Your Own (Galexie, Ingest SDK)

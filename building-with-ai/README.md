@@ -198,6 +198,8 @@ git clone https://github.com/stellar/stellar-dev-skill
 mkdir -p ~/.openclaw/skills && cp -R stellar-dev-skill/skills/* ~/.openclaw/skills/
 ```
 
+**Raw Markdown copies:** the docs site also serves a copy of each official skill, listed in [`index.json`](https://developers.stellar.org/.well-known/agent-skills/index.json). The [Stellar Docs MCP Server](#stellar-docs-mcp-server) offers the same copies as resources, such as `mintlify://skills/assets`. A copy can be older than the repository's version. Its `source` field names the commit it came from.
+
 > **Note:** This skill is AI-generated and currently under manual review. Contributions and PRs are welcome.
 
 ### LumenLoop Skills — Ecosystem Research
@@ -273,6 +275,6 @@ The country-agnostic AI setup, prompt templates, and Soroban debugging material 
 
 ---
 
-*Last updated: October 2026*
+*Last updated: December 2026*
 
 *This guide will be expanded as new AI tools become available for Stellar development.*
