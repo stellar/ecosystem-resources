@@ -195,6 +195,17 @@ ZK-verified indexing with Proof of SQL. Integrated with Stellar as of October 20
 - Enterprise compliance requirements
 - Privacy-centric DeFi and payment apps
 
+### Allium
+
+**Status:** ✅ Available Now
+
+Stellar datasets for SQL analysis, from raw contract events to tables for assets, DEX trades, lending, and stablecoins.
+
+| Feature | Details |
+|---------|---------|
+| **Products** | Explorer, data shares into Snowflake, Databricks, or BigQuery |
+| **Docs** | [Allium's Stellar data catalog](https://docs.allium.so/historical-data/supported-blockchains/other-ecosystems/stellar) |
+
 ### Hubble
 
 **Status:** ✅ Available Now

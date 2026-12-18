@@ -71,12 +71,19 @@ Soroban has three storage types with different characteristics:
 | **Persistent** | Until TTL expires (archived, restorable) | Highest | User data, balances |
 | **Instance** | Tied to the contract instance's TTL | Highest (same tier as persistent) | Config, admin settings |
 
-TTLs are network parameters and can be extended with `extend_ttl` — there is no fixed duration.
+TTLs are network parameters and can be extended with `extend_ttl` — there is no fixed duration. The minimum TTLs differ between Mainnet and Testnet:
+
+| New entry | Mainnet minimum | Testnet minimum |
+|-----------|-----------------|-----------------|
+| **Temporary** | 17,280 ledgers (about 1 day) | 720 ledgers (about 1 hour) |
+| **Persistent** or **Instance** (also when restored) | 2,073,600 ledgers (about 120 days) | 120,960 ledgers (about 7 days) |
+
+The maximum TTL of any entry is 3,110,400 ledgers (about 180 days) on both networks. Validators can vote to change these values. See [Resource Limits & Fees](https://developers.stellar.org/docs/networks/resource-limits-fees#lifetimes) for the current values and how to read them.
 
 ### Temporary Storage
 
 ```rust
-// Temporary: Cheapest, expires after ~24 hours
+// Temporary: Cheapest. A new entry lives at least about 1 day on Mainnet, about 1 hour on Testnet
 e.storage().temporary().set(&key, &value);
 let val: i128 = e.storage().temporary().get(&key).unwrap_or(0);
 ```
