@@ -28,7 +28,7 @@ Install these before a hackathon. Everything here is documented at [developers.s
 | **Stellar CLI** | Build, deploy, and invoke contracts; manage keys and networks | [Install the CLI](https://developers.stellar.org/docs/tools/cli/install-cli) |
 | **Scaffold Stellar** | Contracts plus a React front end: `stellar scaffold init` | [Scaffold Stellar](https://developers.stellar.org/docs/tools/scaffold-stellar) |
 | **Quickstart** (Docker) | A local Stellar network with RPC, Horizon, and a faucet | [Quickstart](https://developers.stellar.org/docs/tools/quickstart) |
-| **Stellar Lab** | Build, sign, simulate, and submit transactions; inspect XDR | [lab.stellar.org](https://lab.stellar.org) |
+| **Stellar Lab** | Build, sign, simulate, and submit transactions; inspect XDR; generate TypeScript bindings for a contract | [lab.stellar.org](https://lab.stellar.org) |
 | **Client SDKs** | Build and submit transactions from your app (JavaScript, Python, Go, and more) | [Client SDKs](https://developers.stellar.org/docs/tools/sdks/client-sdks), [JS SDK helpers](https://developers.stellar.org/docs/tools/sdks/js-sdk-helpers) |
 | **Wallets** | Stellar Wallets Kit, Varial, passkey smart accounts | [Wallet Integration](./wallet-integration/) |
 | **Stellar RPC** | Balances, history, events, and simulation (Horizon is legacy) | [RPC providers](https://developers.stellar.org/docs/data/apis/rpc/providers) |
@@ -59,6 +59,7 @@ In addition to workshop materials, this repository includes reference guides on 
 | [Cross-Chain](./cross-chain/) | USDT0 + LayerZero OFT, Circle CCTP, Axelar, SODAX |
 | [Agentic Payments](./agentic-payments/) | x402, MPP, Stellar CLI for Agents |
 | [Privacy & ZK](./privacy-zk/) | Private payments, confidential tokens, ZK verifiers |
+| [Post-Quantum Accounts](./post-quantum/) | ML-DSA host functions and the ML-DSA Account example |
 | [Community Tools](./community-tools/) | SCF-funded dev tools: Rust helpers, resource reports, Solidity, Unity |
 | [Learning Resources](./learning/) | Tutorials, examples, interactive platforms |
 | [Building with AI](./building-with-ai/) | AI-powered development tools |
@@ -104,6 +105,7 @@ In addition to workshop materials, this repository includes reference guides on 
 - [Cross-Chain](./cross-chain/) - USDT0 over LayerZero, build your own OFT/OApp, Circle CCTP (to and from Stellar), Axelar GMP/ITS, SODAX intents
 - [Agentic Payments](./agentic-payments/) - x402 (facilitators incl. Rail402), MPP charge and session, [Stellar CLI for Agents](./agentic-payments/stellar-cli-for-agents.md)
 - [Privacy & ZK](./privacy-zk/) - Stellar Private Payments, Confidential Tokens, RISC Zero and UltraHonk verifiers, BN254 and Poseidon, Moonlight
+- [Post-Quantum Accounts](./post-quantum/) - ML-DSA signature verification (Protocol 30), ML-DSA Account example, signing libraries
 - [Data Indexing](./indexers/) - Mercury, Goldsky, OBSRVR, Space and Time
 - [Community Tools](./community-tools/) - soroban-sdk-tools, Stellar Resource Usage, Transaction Visualizer, Solang, Unity kit, Tansu
 - [Learning Resources](./learning/) - Examples, interactive platforms, tutorials
