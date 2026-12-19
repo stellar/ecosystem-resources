@@ -26,7 +26,7 @@ Install these before a hackathon. Everything here is documented at [developers.s
 |------|----------------|------------|
 | **soroban-sdk** (Rust) | The SDK every Soroban contract is built on | [Contract SDKs](https://developers.stellar.org/docs/tools/sdks/contract-sdks) |
 | **Stellar CLI** | Build, deploy, and invoke contracts; manage keys and networks | [Install the CLI](https://developers.stellar.org/docs/tools/cli/install-cli) |
-| **Scaffold Stellar** | Contracts plus a React front end: `stellar scaffold init` | [Scaffold Stellar](https://developers.stellar.org/docs/tools/scaffold-stellar) |
+| **Stellar Scaffold** | Contracts plus a React or SvelteKit front end, with typed contract clients: `stellar scaffold init` | [Stellar Scaffold](https://developers.stellar.org/docs/tools/stellar-scaffold) |
 | **Quickstart** (Docker) | A local Stellar network with RPC, Horizon, and a faucet | [Quickstart](https://developers.stellar.org/docs/tools/quickstart) |
 | **Stellar Lab** | Build, sign, simulate, and submit transactions; inspect XDR | [lab.stellar.org](https://lab.stellar.org) |
 | **Client SDKs** | Build and submit transactions from your app (JavaScript, Python, Go, and more) | [Client SDKs](https://developers.stellar.org/docs/tools/sdks/client-sdks), [JS SDK helpers](https://developers.stellar.org/docs/tools/sdks/js-sdk-helpers) |

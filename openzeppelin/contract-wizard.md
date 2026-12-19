@@ -90,7 +90,7 @@ Three download options:
 |--------|----------|
 | **Single File** | Quick testing, copy-paste |
 | **Rust Package** | Standard Cargo project |
-| **Scaffold Stellar** | Full dapp template |
+| **Stellar Scaffold** | Full dapp template |
 
 ## Generated Code Example
 
@@ -162,9 +162,9 @@ stellar contract deploy \
 
 ## Integration with Other Tools
 
-### Scaffold Stellar
+### Stellar Scaffold
 
-Download as a Scaffold Stellar package for a complete dapp template with:
+Download as a [Stellar Scaffold](https://developers.stellar.org/docs/tools/stellar-scaffold) package for a complete dapp template with:
 - Pre-configured frontend
 - Contract bindings
 - Deployment scripts
