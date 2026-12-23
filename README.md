@@ -99,7 +99,7 @@ In addition to workshop materials, this repository includes reference guides on 
 - [Soroban Development](./soroban-development/) - Rust SDK, storage types, testing, common pitfalls
 - [Tokens](./tokens/) - Stellar Assets, SAC, custom Soroban tokens
 - [Oracles](./oracles/) - Reflector Network, DIA Oracle, RedStone, Chainlink
-- [Security](./security/) - Scout Soroban, Almanax, Certora Sunbeam, Komet, Stellar Security Portal, Audit Bank, best practices
+- [Security](./security/) - Scout Soroban, Almanax, Certora Sunbeam, Komet, Stellar Security Portal, Soroban Verifier, Audit Bank, best practices
 - [Infrastructure](./infrastructure/) - Anchors, anchor tools, MoneyGram Ramps, SEPs, Disbursement Platform, Regional Starter Pack, explorers, network status
 - [Cross-Chain](./cross-chain/) - USDT0 over LayerZero, build your own OFT/OApp, Circle CCTP (to and from Stellar), Axelar GMP/ITS, SODAX intents
 - [Agentic Payments](./agentic-payments/) - x402 (facilitators incl. Rail402), MPP charge and session, [Stellar CLI for Agents](./agentic-payments/stellar-cli-for-agents.md)
@@ -114,8 +114,8 @@ In addition to workshop materials, this repository includes reference guides on 
 - [Stellar Docs MCP Server](./building-with-ai/README.md#stellar-docs-mcp-server) - Official, no-sign-in MCP server for searching and reading the Stellar docs. Use it when you want answers from the official docs only: `claude mcp add --transport http --scope user stellar-docs "https://developers.stellar.org/mcp"`.
 - [llms.txt](https://developers.stellar.org/llms.txt) - Machine-readable map of the Stellar docs. Paste it into any AI tool.
 - [Stellar CLI for Agents](./agentic-payments/stellar-cli-for-agents.md) - Give your agent a wallet: balances, transfers, on-chain allowances, and human-approved drafts with the Stellar CLI.
-- [Stellar Skills Marketplace](https://skills.stellar.org/) - Official marketplace for browsing Stellar agent skills: Soroban, wallets, assets, RPC, agent payments (x402 + MPP), ZK proofs, cross-chain, plus community skills (OpenZeppelin, DeFindex, Soroswap, SODAX, Trustless Work, Stellar Registry, Scopuly, Caatinga, and more).
-- [Stellar Dev Skill](https://github.com/stellar/stellar-dev-skill) - AI skill covering Soroban, Stellar SDK, RPC, wallets, agent payments, ZK proofs, cross-chain, and ecosystem. Install via `/plugin install stellar-dev@stellar-dev` in Claude Code.
+- [Stellar Skills Marketplace](https://skills.stellar.org/) - Official marketplace for browsing Stellar agent skills: Soroban, wallets, assets, RPC, agent payments (x402 + MPP), ZK proofs, cross-chain, post-quantum signatures, plus community skills (OpenZeppelin, DeFindex, Soroswap, SODAX, Trustless Work, Stellar Registry, Scopuly, Caatinga, and more).
+- [Stellar Dev Skill](https://github.com/stellar/stellar-dev-skill) - AI skill covering Soroban, Stellar SDK, RPC, wallets, agent payments, ZK proofs, cross-chain, post-quantum signatures, and ecosystem. Install via `/plugin install stellar-dev@stellar-dev` in Claude Code.
 - [LumenLoop Skills](https://github.com/lumenloop/lumenloop-skills) - Eight agent skills for ecosystem research (sector landscapes, project due diligence, SCF submission radar), powered by LumenLoop's free read-only MCP server. Works with any MCP client.
 - [stellar-build](https://github.com/kaankacar/stellar-build) - One-command install of 46 skills covering the full journey from idea to mainnet deploy and SCF grant submission, with six DevRel-persona agents.
 - [Stellar AI Guide](https://github.com/kaankacar/stellar-ai-guide) - Monorepo of regional AI developer guides (Mexico, Brazil, template for new countries): country-agnostic free AI tooling, recommended AI tools, and starter prompts, plus per-country dev setup, anchor, and payment-rail docs.

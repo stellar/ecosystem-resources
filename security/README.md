@@ -96,6 +96,20 @@ A community database of Soroban audit reports and vulnerability findings, with s
 | **Website** | [stellarsecurityportal.com](https://stellarsecurityportal.com/) |
 | **Type** | Audit and vulnerability database |
 
+### Soroban Verifier
+
+An open-source contract source verification service, built by 57Blocks. You give it a deployed contract and an archive of its source. It rebuilds the source in an isolated sandbox, then compares the rebuilt Wasm with the deployed Wasm byte for byte. The build environment comes from the [SEP-58](https://github.com/stellar/stellar-protocol/blob/master/ecosystem/sep-0058.md) metadata in the deployed Wasm. If a contract records only its Stellar CLI and Rust versions, the service composes an environment from those versions.
+
+| Feature | Details |
+|---------|---------|
+| **Website** | [sv.blocksmith.co](https://sv.blocksmith.co) |
+| **Docs** | [sv.blocksmith.co/docs](https://sv.blocksmith.co/docs/) (submit a contract, read results, run your own verifier) |
+| **GitHub** | [57blocks/soroban-verification-service](https://github.com/57blocks/soroban-verification-service) |
+| **TypeScript SDK** | [soroban-verification-client](https://www.npmjs.com/package/soroban-verification-client) (reads results from one or more verifiers) |
+| **Type** | Contract source verification |
+
+> **Note:** A verified result means that the complete source produces the deployed bytes. It is not an audit of the code.
+
 ## Audit Programs
 
 ### Soroban Audit Bank
@@ -224,3 +238,4 @@ pub fn withdraw(e: &Env, user: Address, amount: i128) {
 - [Almanax](https://www.almanax.ai)
 - [Certora Sunbeam](https://docs.certora.com/en/latest/docs/sunbeam/index.html)
 - [Stellar Security Portal](https://stellarsecurityportal.com/)
+- [Soroban Verifier](https://sv.blocksmith.co)
