@@ -40,7 +40,13 @@ A SvelteKit demo application and portable TypeScript library for building fiat o
 - Composable SEP protocol library (SEP-1, 6, 10, 12, 24, 31, 38) — one independently usable file per SEP
 - Two-lens anchor curation — a commercial bar (locally denominated assets, local payment rails, competitive rates, deep liquidity) and a developer bar (open self-service access, accurate docs, high-fidelity sandbox, agent-buildable, fee discoverability) — with a live per-criterion scorecard, plus regional honorable mentions and in-vetting candidates
 - API-key anchors run behind server proxy routes; SEP anchors (SeevCash, test anchor, TR Mock) run directly in the browser
-- Working Testnet on-ramp simulations you can try end to end
+- Testnet on-ramp simulations, with the known issues listed on each anchor's page
+
+**Known issues (December 2026).** The starter pack rechecked its anchors against the live sandboxes. Read the anchor's page before you pick one:
+- **Etherfuse:** the starter pack's client can't onboard customers, because Etherfuse removed the endpoints it uses. The v1 API behind the client stops working on [January 17, 2027](https://docs.etherfuse.com/changelog/deprecations). New features, including Brazil, ship in v2 only.
+- **Koywe, SeevCash, and Chipper bank on-ramps:** sandbox flows fail with the starter pack's clients. The cause is under investigation.
+- **Manteca:** the Brazil off-ramp payout stalls in the sandbox. The Argentina payout completes.
+- **TR Mock Anchor:** offline.
 
 ### Anchor Tools
 

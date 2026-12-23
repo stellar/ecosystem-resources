@@ -161,12 +161,12 @@ Use Context7 to query up-to-date Stellar documentation in AI assistants.
 The official marketplace for browsing Stellar agent skills. Curated modules give AI agents (Claude Code, Cursor, OpenAI Codex) the right Stellar context before they write code.
 
 - **URL:** [skills.stellar.org](https://skills.stellar.org/)
-- **Covers:** Soroban smart contracts, frontend & wallets, Stellar Assets & SAC, RPC & Horizon APIs, agent payments (x402 + MPP), ZK proofs, SEPs & ecosystem, cross-chain (CCTP, Axelar, LayerZero)
+- **Covers:** Soroban smart contracts, frontend & wallets, Stellar Assets & SAC, RPC & Horizon APIs, agent payments (x402 + MPP), ZK proofs, SEPs & ecosystem, cross-chain (CCTP, Axelar, LayerZero), post-quantum signatures (ML-DSA)
 - **Community skills:** contributed and maintained by their authors — OpenZeppelin Contracts, DeFindex SDK, Soroswap SDK, SODAX, Trustless Work Escrow, Stellar Registry, Scopuly Wallet, Caatinga, and more; browse the full list on the site
 
 ### Stellar Dev Skill
 
-An AI skill that gives assistants deep, current knowledge of the Stellar development ecosystem. The eight sub-skills are each self-contained; the larger ones are a short `SKILL.md` router plus companion files that load only when the task calls for them, so your agent pulls in the frontend or ZK material without dragging in the rest.
+An AI skill that gives assistants deep, current knowledge of the Stellar development ecosystem. The nine sub-skills are each self-contained; the larger ones are a short `SKILL.md` router plus companion files that load only when the task calls for them, so your agent pulls in the frontend or ZK material without dragging in the rest.
 
 **Repository:** [stellar/stellar-dev-skill](https://github.com/stellar/stellar-dev-skill)
 
@@ -179,6 +179,7 @@ An AI skill that gives assistants deep, current knowledge of the Stellar develop
 - Agent payments: x402 and the Machine Payments Protocol (MPP)
 - ZK proofs, security patterns, common pitfalls
 - Cross-chain: Circle CCTP, Axelar GMP/ITS, and LayerZero OApp/OFT — including USDT0, native USDT on Stellar
+- Post-quantum signatures: ML-DSA signers for contract accounts (see [Quantum Readiness](https://developers.stellar.org/docs/build/quantum-readiness))
 - DeFi protocols and ecosystem tools
 
 **Installing in Claude Code:**
@@ -197,6 +198,8 @@ npx skills add https://github.com/stellar/stellar-dev-skill
 git clone https://github.com/stellar/stellar-dev-skill
 mkdir -p ~/.openclaw/skills && cp -R stellar-dev-skill/skills/* ~/.openclaw/skills/
 ```
+
+**Upgrading from 1.x:** since v2.0.0, every skill name starts with `stellar-`. For example, `smart-contracts` is now `stellar-smart-contracts`. If you installed an earlier version, follow the [upgrade steps](https://github.com/stellar/stellar-dev-skill#upgrading-from-1x) for your tool. With `npx skills` or copied folders, you must also remove the old names.
 
 **Raw Markdown copies:** the docs site also serves a copy of each official skill, listed in [`index.json`](https://developers.stellar.org/.well-known/agent-skills/index.json). The [Stellar Docs MCP Server](#stellar-docs-mcp-server) offers the same copies as resources, such as `mintlify://skills/assets`. A copy can be older than the repository's version. Its `source` field names the commit it came from.
 
